@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Post</title>
+</head>
+<body>
+
+<h2>Edit Post</h2>
+
+<form action="/posts/<%= post.id %>?_method=PATCH" method="POST">
+    <label>Username:</label>
+    <input type="text" name="username" value="<%= post.username %>" required><br><br>
+
+    <label>Image URL:</label>
+    <input type="text" name="image" value="<%= post.image %>" required><br><br>
+
+    <label>Caption:</label>
+    <input type="text" name="caption" value="<%= post.caption %>" required><br><br>
+
+    <button type="submit">Save Changes</button>
+</form>
+
+</body>
+</html>
